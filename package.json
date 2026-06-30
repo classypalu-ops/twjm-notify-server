@@ -1,0 +1,13 @@
+{
+  "name": "twjm-notify-server",
+  "version": "1.0.0",
+  "description": "TWJM Fellowship - daily verse & fellowship push notification server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "firebase-admin": "^14.1.0"
+  }
+}
